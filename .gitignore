@@ -1,0 +1,28 @@
+# Raw and intermediate data
+/data/raw/
+/data/intermediate/
+
+# Exclude processed data except aggregated Tableau outputs
+/data/processed/*
+!/data/processed/tableau/
+
+# Local Tableau backups (pending verification)
+*.twbx
+*.hyper
+
+# Temporary files
+~$*
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local editor settings
+.vscode/
+
+# Credentials and environment variables
+.env
+.env.*

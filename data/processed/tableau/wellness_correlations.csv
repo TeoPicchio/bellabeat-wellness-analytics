@@ -1,0 +1,7 @@
+activity_metric,sleep_metric,metric_order,overall_correlation,within_user_correlation,matched_records,unique_users
+Total Steps,Sleep Duration,1,-0.1989,-0.1449,409,23
+Total Steps,Sleep Efficiency,2,-0.1109,-0.0113,409,23
+Active Minutes,Sleep Duration,3,-0.0715,-0.0761,409,23
+Active Minutes,Sleep Efficiency,4,0.0399,0.048,409,23
+Sedentary Share,Sleep Duration,5,-0.1582,-0.0824,409,23
+Sedentary Share,Sleep Efficiency,6,-0.0247,-0.0256,409,23

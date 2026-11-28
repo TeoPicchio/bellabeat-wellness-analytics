@@ -1,0 +1,2 @@
+total_users,total_daily_records,eligible_daily_records,start_date,end_date,observation_period_days,avg_daily_steps,avg_daily_distance_km,avg_daily_calories,avg_active_minutes,avg_sedentary_minutes,avg_sedentary_share_pct,sleep_records,sleep_users,avg_sleep_hours,avg_hours_in_bed,avg_sleep_efficiency_pct,total_hourly_records
+35,1373,1367,2016-03-12,2016-05-12,62,7409.76,5.31,2304.88,222.54,999.42,80.48,410,24,6.99,7.64,91.65,46008

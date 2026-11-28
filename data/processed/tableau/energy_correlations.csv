@@ -1,0 +1,5 @@
+metric_name,metric_order,overall_correlation,within_user_correlation,daily_records,unique_users
+Total Steps,1,0.5756,0.8024,1367,35
+Total Active Minutes,2,0.4579,0.7761,1367,35
+Very Active Minutes,3,0.599,0.5899,1367,35
+Sedentary Minutes,4,-0.1107,-0.1811,1367,35

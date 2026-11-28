@@ -1,0 +1,8 @@
+day_of_week,weekday_order,is_weekend,daily_records,unique_users,avg_daily_steps,avg_daily_distance_km,avg_daily_calories,avg_active_minutes,avg_very_active_minutes,avg_fairly_active_minutes,avg_lightly_active_minutes,avg_sedentary_minutes,avg_sedentary_share_pct,days_reaching_10000_steps_pct
+Monday,1,false,188,35,7541.32,5.37,2298.4,218.98,21.61,12.7,184.68,1029.72,81.23,32.98
+Tuesday,2,false,200,35,7757.56,5.56,2350.58,230.8,21.2,13.89,195.71,1010.07,80.34,36.0
+Wednesday,3,false,198,35,7547.58,5.46,2320.76,223.22,19.86,13.44,189.92,994.71,80.27,33.33
+Thursday,4,false,193,35,7343.62,5.25,2246.8,214.66,19.12,12.71,182.83,980.19,80.57,30.57
+Friday,5,false,199,35,7187.53,5.14,2325.1,229.06,18.57,15.82,194.67,1020.27,80.5,26.63
+Saturday,6,true,197,35,7830.97,5.6,2349.42,238.11,21.02,14.36,202.73,964.15,78.88,33.5
+Sunday,7,true,192,35,6641.14,4.79,2239.01,201.94,18.35,12.61,170.98,997.44,81.67,27.08

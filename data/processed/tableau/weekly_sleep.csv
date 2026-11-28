@@ -1,0 +1,8 @@
+day_of_week,weekday_order,is_weekend,sleep_records,unique_users,avg_sleep_hours,avg_hours_in_bed,avg_recorded_non_sleep_minutes_in_bed,avg_sleep_efficiency_pct,below_7_hours_pct
+Monday,1,false,46,16,6.99,7.62,37.85,91.97,41.3
+Tuesday,2,false,65,18,6.74,7.39,38.75,91.09,53.85
+Wednesday,3,false,66,19,7.24,7.83,35.35,92.13,31.82
+Thursday,4,false,64,19,6.69,7.25,33.58,92.27,46.88
+Friday,5,false,57,21,6.76,7.42,39.63,92.01,54.39
+Saturday,6,true,57,21,6.98,7.66,40.77,91.5,47.37
+Sunday,7,true,55,20,7.55,8.39,50.76,90.51,32.73

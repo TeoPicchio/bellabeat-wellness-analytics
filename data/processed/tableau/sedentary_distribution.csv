@@ -1,0 +1,5 @@
+sedentary_category,category_order,daily_records,percentage_of_days,avg_daily_steps,avg_active_minutes,avg_sedentary_minutes,avg_sedentary_share_pct
+Below 60%,1,52,3.8,10505.33,403.83,451.54,50.96
+60% to below 75%,2,390,28.53,10965.23,325.49,772.18,70.05
+75% to below 90%,3,612,44.77,7884.02,234.52,1026.78,81.24
+90% and above,4,313,22.9,1538.02,40.74,1320.09,96.91
